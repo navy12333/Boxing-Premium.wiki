@@ -52,3 +52,4 @@ After a few matches however the config will change to something like this:
 Don't worry. The config can still be edited. Even the stats ;)
 
 Any questions or bugs. Feel free to make a ticket. Right here:
+[https://github.com/navy12333/Boxing-Premium/issues](https://github.com/navy12333/Boxing-Premium/issues)
